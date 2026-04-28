@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Monitor de Consumo</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+    <section class="header">
+      <h1>Monitor de Consumo</h1>
+      <p>STM32 + ACS712 + HM-10 BLE</p>
+    </section>
+
+    <section class="connection-card">
+      <h2>Bluetooth</h2>
+
+      <p id="status">Estado: Desconectado</p>
+
+      <div class="buttons">
+        <button id="btnConnect">Conectar HM-10</button>
+        <button id="btnDisconnect">Desconectar</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <span>Estado</span>
+        <strong id="estado">--</strong>
+      </div>
+
+      <div class="card">
+        <span>Relay</span>
+        <strong id="relay">--</strong>
+      </div>
+
+      <div class="card">
+        <span>Voltaje</span>
+        <strong id="voltaje">-- V</strong>
+      </div>
+
+      <div class="card">
+        <span>Corriente</span>
+        <strong id="corriente">-- A</strong>
+      </div>
+
+      <div class="card main">
+        <span>Potencia actual</span>
+        <strong id="watts">-- W</strong>
+      </div>
+
+      <div class="card main">
+        <span>Energía acumulada</span>
+        <strong id="energia">-- Wh</strong>
+      </div>
+    </section>
+
+    <section class="control-card">
+      <h2>Controles</h2>
+
+      <div class="buttons">
+        <button id="btnGet">Actualizar</button>
+        <button id="btnOn">Encender</button>
+        <button id="btnOff">Apagar</button>
+        <button id="btnReset">Reset energía</button>
+        <button id="btnCal">Calibrar</button>
+      </div>
+    </section>
+
+    <section class="control-card">
+      <h2>Configuración</h2>
+
+      <label>
+        Voltaje usado para calcular watts:
+        <input id="inputVoltaje" type="number" value="127" />
+      </label>
+
+      <button id="btnSetVoltaje">Guardar voltaje</button>
+    </section>
+
+    <section class="log-card">
+      <h2>Datos recibidos</h2>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Monitor de Consumo</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+    <section class="header">
+      <h1>Monitor de Consumo</h1>
+      <p>STM32 + ACS712 + HM-10 BLE</p>
+    </section>
+
+    <section class="connection-card">
+      <h2>Bluetooth</h2>
+
+      <p id="status">Estado: Desconectado</p>
+
+      <div class="buttons">
+        <button id="btnConnect">Conectar HM-10</button>
+        <button id="btnDisconnect">Desconectar</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <span>Estado</span>
+        <strong id="estado">--</strong>
+      </div>
+
+      <div class="card">
+        <span>Relay</span>
+        <strong id="relay">--</strong>
+      </div>
+
+      <div class="card">
+        <span>Voltaje</span>
+        <strong id="voltaje">-- V</strong>
+      </div>
+
+      <div class="card">
+        <span>Corriente</span>
+        <strong id="corriente">-- A</strong>
+      </div>
+
+      <div class="card main">
+        <span>Potencia actual</span>
+        <strong id="watts">-- W</strong>
+      </div>
+
+      <div class="card main">
+        <span>Energía acumulada</span>
+        <strong id="energia">-- Wh</strong>
+      </div>
+    </section>
+
+    <section class="control-card">
+      <h2>Controles</h2>
+
+      <div class="buttons">
+        <button id="btnGet">Actualizar</button>
+        <button id="btnOn">Encender</button>
+        <button id="btnOff">Apagar</button>
+        <button id="btnReset">Reset energía</button>
+        <button id="btnCal">Calibrar</button>
+      </div>
+    </section>
+
+    <section class="control-card">
+      <h2>Configuración</h2>
+
+      <label>
+        Voltaje usado para calcular watts:
+        <input id="inputVoltaje" type="number" value="127" />
+      </label>
+
+      <button id="btnSetVoltaje">Guardar voltaje</button>
+    </section>
+
+    <section class="log-card">
+      <h2>Datos recibidos</h2>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
